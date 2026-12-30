@@ -202,7 +202,7 @@ export const featured = [
   },
   {
     name: 'CyberSentinel',
-    updated: '2026-09-03',
+    updated: '2026-12-30',
     subtitle: 'AI phishing and scam detection',
     blurb:
       'Scans suspicious links, files, emails, messages and screenshots. In a three-person MCA team I owned the backend, database and API integration: the PostgreSQL data layer and the Django APIs that connect the React frontend to the ML detection.',
@@ -211,7 +211,7 @@ export const featured = [
     live: 'https://cybersentinel-beige.vercel.app',
     image: {
       src: 'projects/cybersentinel.webp',
-      alt: 'CyberSentinel sample URL scan flagging a phishing link with a risk score of 92',
+      alt: 'CyberSentinel homepage marking the real domain in a fake PayPal link and scoring it 90',
     },
   },
   {
@@ -308,7 +308,6 @@ export const projects = [
       'A learning project in Go, layered into handlers, services and storage interfaces behind REST endpoints for uploads, search and ratings, with a Next.js frontend.',
     stack: ['Go', 'Next.js', 'P2P'],
     github: 'https://github.com/Arpan7125/Pear-to-pear-academic',
-    live: 'https://frontend-one-lake-66.vercel.app',
   },
   {
     name: 'Vehicle Management System',
