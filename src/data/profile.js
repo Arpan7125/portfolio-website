@@ -307,7 +307,6 @@ export const projects = [
     blurb:
       'A learning project in Go, layered into handlers, services and storage interfaces behind REST endpoints for uploads, search and ratings, with a Next.js frontend.',
     stack: ['Go', 'Next.js', 'P2P'],
-    github: 'https://github.com/Arpan7125/Pear-to-pear-academic',
   },
   {
     name: 'Vehicle Management System',
