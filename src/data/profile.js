@@ -334,12 +334,13 @@ export const projects = [
   },
   {
     name: 'Upside Down Communicator',
-    updated: '2026-02-07',
+    updated: '2026-12-30',
     subtitle: 'Stranger Things cipher machine',
     blurb:
-      'Encodes messages in six ways, including Morse, Christmas lights, a binary grid and an audio waveform, on a military-style display.',
+      'A fan project that turns messages into Morse, Christmas lights, binary, tones, glyphs and colour, and plays them on a second browser tab. 24 tests run before each update of the demo.',
     stack: ['JavaScript', 'Web Audio API', 'CSS3'],
     github: 'https://github.com/Arpan7125/-UPSIDE-DOWN-COMMUNICATOR-',
+    live: 'https://arpan7125.github.io/-UPSIDE-DOWN-COMMUNICATOR-/',
   },
   {
     name: 'Midas',
