@@ -15,6 +15,13 @@ describe('portfolio content', () => {
     for (const link of links) expect(link).toMatch(/^https:\/\//);
   });
 
+  // These demos show invented data or are broken. Remove a line once it is fixed.
+  it('does not link to demos that are known to be wrong', () => {
+    const live = all.map((p) => p.live);
+    expect(live).not.toContain('https://cloud-sentinel-z3.vercel.app');
+    expect(live).not.toContain('https://vc-sourcing-app.vercel.app');
+  });
+
   it('has a file and alt text for every image', () => {
     expect(existsSync(`public/${driver.photo}`)).toBe(true);
     for (const { name, image } of featured.filter((p) => p.image)) {

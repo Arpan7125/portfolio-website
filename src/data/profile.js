@@ -62,7 +62,7 @@ export const calendar = [
     notes: [
       'Won the internal round of the Smart India Hackathon in 2024 with Mining Chatbot 2.0, an NLP assistant for mining law',
       'Studied data structures, algorithms, networks and databases',
-      'Built my first shipped projects across Android, P2P systems and the web',
+      'Built my first Android and web projects',
     ],
   },
   {
@@ -85,7 +85,7 @@ export const calendar = [
     notes: [
       'Coursework in advanced software engineering and distributed systems',
       'Published an AI research paper in the IJCRT journal in 2025',
-      'Took the Procto proctoring platform from a course project to its third version',
+      'Worked with classmates on Procto, an exam platform with AI question generation',
     ],
   },
   {
@@ -217,9 +217,9 @@ export const featured = [
   {
     name: 'Procto 3.0',
     updated: '2026-03-04',
-    subtitle: 'AI exam proctoring',
+    subtitle: 'Online exams for faculty and students',
     blurb:
-      'Lets faculty build exams, watch them live and flag events such as tab switching or a missing face. I built the REST APIs for sessions and users, modelled the data in Prisma, secured the endpoints with JWT and Passport.js, and automated deployment with Docker and shell scripts.',
+      'A team project where faculty build courses, question banks and exams, with JWT login and role checks. I added question generation with Gemini, Google and GitHub sign-in, and the database changes behind them. Live proctoring is not in this version.',
     stack: ['Node.js', 'Express', 'PostgreSQL', 'Prisma', 'Docker', 'JWT'],
     github: 'https://github.com/Arpan7125/procto-3.0',
   },
@@ -231,29 +231,46 @@ export const featured = [
  */
 export const projects = [
   {
+    name: 'IncidentDesk',
+    updated: '2026-12-22',
+    subtitle: 'Incident tracker for engineering teams',
+    blurb:
+      'Tracks an incident from open to resolved, with a timeline, search and a dashboard. The API refuses to resolve an incident without a root cause, and stops two people overwriting each other. 38 API tests run on GitHub.',
+    stack: ['React', 'Express', 'MongoDB', 'Vitest', 'Docker'],
+    github: 'https://github.com/Arpan7125/incident-desk',
+  },
+  {
+    name: 'Cats vs Dogs',
+    updated: '2026-12-15',
+    subtitle: 'Kubernetes delivery pipeline',
+    blurb:
+      'A small voting app from my DevOps exam. Every push is tested, built into an image and deployed to a temporary Kubernetes cluster in GitHub Actions, with a Helm chart and Prometheus monitoring.',
+    stack: ['Kubernetes', 'Helm', 'GitHub Actions', 'Prometheus'],
+    github: 'https://github.com/Arpan7125/cats-vs-dogs-devops',
+  },
+  {
     name: 'Mining Chatbot 2.0',
     subtitle: 'Legal-compliance assistant',
     blurb:
-      'A Python chatbot that answers questions about mining law by searching the legislation. It won the internal round of the Smart India Hackathon in 2024.',
-    stack: ['Python', 'NLP'],
+      'An assistant that answers questions about mining law. It won the internal round of the Smart India Hackathon in 2024. The original code is not published, and a rebuild is planned.',
+    stack: ['NLP'],
   },
   {
     name: 'CloudSentinel-Z3',
     updated: '2026-06-15',
     subtitle: 'Cloud security dashboard prototype',
     blurb:
-      'A Flask prototype with views for cloud assets, threats, compliance and reports across AWS, Azure and GCP, running on sample data.',
-    stack: ['Python', 'Flask', 'SQLAlchemy', 'Prometheus', 'Vercel'],
+      'A Flask prototype with views for cloud assets, threats, compliance and reports across AWS, Azure and GCP, running on sample data. The scores are sample values too.',
+    stack: ['Python', 'Flask', 'SQLAlchemy', 'Prometheus'],
     github: 'https://github.com/Arpan7125/CloudSentinel-Z3',
-    live: 'https://cloud-sentinel-z3.vercel.app',
   },
   {
     name: 'Rayeva AI',
     updated: '2026-02-27',
     subtitle: 'AI modules for sustainable commerce',
     blurb:
-      'Tags products and drafts B2B proposals with an LLM, then checks every answer against business rules such as budget limits before it is stored.',
-    stack: ['Node.js', 'Express', 'Prisma', 'Claude API'],
+      'Tags products and drafts B2B proposals with an LLM, and validates the answers before storing them. The budget check still lets some over-budget proposals through, and I am fixing it.',
+    stack: ['Node.js', 'Express', 'Prisma', 'OpenAI API'],
     github: 'https://github.com/Arpan7125/Rayeva-AI',
   },
   {
@@ -261,7 +278,7 @@ export const projects = [
     updated: '2026-08-13',
     subtitle: 'Disaster message triage',
     blurb:
-      'An ensemble model that sorts real disaster messages into critical, high and low priority so responders see the most urgent first. Part of my machine learning coursework.',
+      'An ensemble model that sorts real disaster messages into critical, high and low priority with 72% accuracy. It still misses about 41% of critical messages, so it is a study, not a tool to rely on. Part of my machine learning coursework.',
     stack: ['Python', 'Jupyter', 'Ensemble ML', 'SHAP'],
     github: 'https://github.com/Arpan7125/AIML',
   },
@@ -270,7 +287,7 @@ export const projects = [
     updated: '2026-06-08',
     subtitle: 'CI/CD starter',
     blurb:
-      'A React, Express and PostgreSQL app behind Nginx. GitHub Actions builds and checks it, publishes the images and can deploy them to a Linux VM.',
+      'A React, Express and PostgreSQL app behind Nginx. GitHub Actions builds and checks it, then publishes the images. The deploy step to a Linux VM is not working yet.',
     stack: ['Docker', 'Nginx', 'GitHub Actions', 'PostgreSQL'],
     github: 'https://github.com/Arpan7125/devops',
   },
@@ -279,17 +296,16 @@ export const projects = [
     updated: '2026-02-21',
     subtitle: 'Startup sourcing for venture analysts',
     blurb:
-      'Finds startups from plain-language searches, enriches company profiles by reading their websites with Gemini, and saves deals to lists. Uses a sample set of ten startups.',
+      'A prototype for browsing ten sample startups, saving them to lists with notes and exporting them as CSV. The AI search and company lookup are being repaired, so the demo is not linked for now.',
     stack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Gemini API'],
     github: 'https://github.com/Arpan7125/vc-sourcing-app',
-    live: 'https://vc-sourcing-app.vercel.app',
   },
   {
     name: 'Car App',
     updated: '2026-02-27',
     subtitle: 'Native Android car browser',
     blurb:
-      'Loads car details and images from a remote API, with loading, error and retry states and an MVVM structure.',
+      'Browses cars and their details from built-in sample data, with an MVVM structure and Retrofit in place for a real API.',
     stack: ['Kotlin', 'Jetpack Compose', 'Coroutines', 'Retrofit'],
     github: 'https://github.com/Arpan7125/Car-App',
   },
@@ -297,23 +313,24 @@ export const projects = [
     name: 'UberClone',
     subtitle: 'Realtime ride hailing',
     blurb:
-      'Live driver tracking over WebSockets, GPS-based matching and a trip state shared in real time between rider and driver.',
-    stack: ['Node.js', 'React', 'Socket.io', 'GPS'],
+      'Unfinished. The rider and driver screens are built in React. Creating a ride, matching drivers and live tracking are still to be repaired.',
+    stack: ['Node.js', 'React', 'Socket.io'],
   },
   {
     name: 'P2P Academic Library',
     updated: '2026-03-27',
-    subtitle: 'Peer-to-peer resource sharing',
+    subtitle: 'File sharing for students',
     blurb:
       'A learning project in Go, layered into handlers, services and storage interfaces behind REST endpoints for uploads, search and ratings, with a Next.js frontend.',
-    stack: ['Go', 'Next.js', 'P2P'],
+    stack: ['Go', 'Next.js'],
   },
   {
     name: 'Vehicle Management System',
-    subtitle: 'Fleet management platform',
+    subtitle: 'Parking and gate entry lab',
     blurb:
-      'Vehicle tracking, maintenance scheduling and role-based access control, with REST APIs on Node.js, Express and MongoDB.',
-    stack: ['Node.js', 'Express', 'MongoDB'],
+      'A small coursework server that records parking and gate entries. Logins, maintenance scheduling and tracking are planned.',
+    stack: ['Node.js', 'Express'],
+    github: 'https://github.com/Arpan7125/lab08',
   },
   {
     name: 'Upside Down Communicator',
@@ -325,20 +342,12 @@ export const projects = [
     github: 'https://github.com/Arpan7125/-UPSIDE-DOWN-COMMUNICATOR-',
   },
   {
-    name: 'Revelation',
-    updated: '2026-02-06',
-    subtitle: 'Native Android app',
-    blurb: 'Built in Android Studio with a structured app architecture and modern UI patterns.',
-    stack: ['Kotlin', 'Android'],
-    github: 'https://github.com/Arpan7125/Revelation-android-studio',
-  },
-  {
     name: 'Midas',
     updated: '2026-01-30',
     subtitle: 'JPMorgan Chase virtual experience',
     blurb:
-      'Work on the transaction processing pipeline of the Midas financial platform, from the Advanced Software Engineering programme on Forage.',
-    stack: ['Software engineering', 'Finance'],
+      'The starter project from the Advanced Software Engineering programme on Forage. The repository holds only the starter code so far, and I have not added my solution yet.',
+    stack: ['Java', 'Spring Boot'],
     github: 'https://github.com/Arpan7125/forage-midas',
   },
 ];
