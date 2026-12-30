@@ -16,8 +16,6 @@
   --color-secondary: #b0b2b5;
   --color-muted: #8f9296;
 
-  /* Overcast sky above the circuit, sampled from the hero photo */
-  --color-sky: #e6e8eb;
   --color-ink: #17181a;
 
   /* The one accent. The light step is for text on asphalt. */
@@ -73,5 +71,96 @@
     * {
       transition-duration: 0.001ms !important;
     }
+  }
+}
+
+/* Depth on scroll. Driven by the scroll position in CSS, so nothing waits for
+   JavaScript: without support, or with reduced motion, content is just there. */
+.lap {
+  display: none;
+}
+
+.tilt {
+  position: relative;
+  perspective: 1100px;
+}
+
+.tilt-face {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  transform: rotateX(var(--tilt-x, 0deg)) rotateY(var(--tilt-y, 0deg));
+  transition: transform 260ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tilt-face::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  background: radial-gradient(
+    420px circle at var(--light-x, 50%) var(--light-y, 50%),
+    rgb(255 255 255 / 0.28),
+    transparent 70%
+  );
+  transition: opacity 260ms;
+}
+
+.tilt[data-active] .tilt-face::after {
+  opacity: 1;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .rise {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 90%;
+    }
+
+    .depth {
+      animation: depth linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 38%;
+    }
+
+    .roll {
+      animation: roll linear both;
+      animation-timeline: view();
+    }
+
+    .lap {
+      display: block;
+      transform-origin: left;
+      animation: lap linear both;
+      animation-timeline: scroll(root);
+    }
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0.15;
+    transform: perspective(900px) translateY(36px) rotateX(-14deg);
+  }
+}
+
+@keyframes depth {
+  from {
+    opacity: 0.3;
+    transform: perspective(1100px) translateY(50px) rotateX(26deg) scale(0.9);
+  }
+}
+
+@keyframes roll {
+  from {
+    transform: rotate(-540deg);
+  }
+}
+
+@keyframes lap {
+  from {
+    transform: scaleX(0);
   }
 }

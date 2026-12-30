@@ -15,7 +15,8 @@
     "@fontsource/barlow-semi-condensed": "^6.0.1",
     "@fontsource/ibm-plex-mono": "^5.2.5",
     "react": "^19.1.1",
-    "react-dom": "^19.1.1"
+    "react-dom": "^19.1.1",
+    "three": "^0.188.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

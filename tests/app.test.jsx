@@ -26,6 +26,15 @@ describe('page', () => {
   });
 });
 
+describe('hero', () => {
+  it('shows a still image, and no motion control, where the 3D scene cannot run', () => {
+    render(<App />); // jsdom has no WebGL
+    expect(screen.getByAltText(/red formula car/i)).toBeTruthy();
+    expect(screen.queryByRole('button', { name: /motion/i })).toBeNull();
+    expect(renderPage()).toContain('media/night-lap.webp');
+  });
+});
+
 describe('mobile menu', () => {
   it('opens, then closes on Escape and after choosing a section', async () => {
     const user = userEvent.setup();

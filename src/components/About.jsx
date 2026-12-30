@@ -12,7 +12,7 @@ export default function About() {
             width="512"
             height="512"
             loading="lazy"
-            className="aspect-square w-full max-w-[280px] rounded-xl object-cover"
+            className="depth aspect-square w-full max-w-[280px] rounded-xl object-cover"
           />
           <dl className="mt-6 space-y-4">
             {driver.now.map(([label, value]) => (
@@ -26,7 +26,7 @@ export default function About() {
 
         <div className="grid content-start gap-x-12 gap-y-8 lg:grid-cols-2">
           {engineerNotes.map((note) => (
-            <div key={note.title}>
+            <div key={note.title} className="rise">
               <h3 className="text-2xl leading-8">{note.title}</h3>
               <p className="mt-2 max-w-[60ch] text-secondary">{note.text}</p>
             </div>

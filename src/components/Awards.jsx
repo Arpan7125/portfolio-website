@@ -8,7 +8,7 @@ export default function Awards() {
         {trophies.map((t) => (
           <li
             key={t.title}
-            className="grid gap-x-8 gap-y-1 border-b border-line py-6 md:grid-cols-[200px_1fr]"
+            className="rise grid gap-x-8 gap-y-1 border-b border-line py-6 md:grid-cols-[200px_1fr]"
           >
             <span className="font-mono text-sm leading-7 text-secondary">{t.year}</span>
             <div>

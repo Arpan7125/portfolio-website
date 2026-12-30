@@ -1,4 +1,5 @@
 import Section from './Section';
+import Tilt from './Tilt';
 import { featured, formatDate, projects } from '../data/profile';
 
 function Links({ project }) {
@@ -41,18 +42,20 @@ function Featured({ project }) {
       }`}
     >
       {image ? (
-        <img
-          src={image.src}
-          alt={image.alt}
-          width="1280"
-          height="800"
-          loading="lazy"
-          className="h-auto w-full rounded-xl"
-        />
+        <Tilt className="depth">
+          <img
+            src={image.src}
+            alt={image.alt}
+            width="1280"
+            height="800"
+            loading="lazy"
+            className="h-auto w-full rounded-xl"
+          />
+        </Tilt>
       ) : (
         title
       )}
-      <div>
+      <div className="rise">
         {image && <div className="mb-4">{title}</div>}
         <p>{blurb}</p>
         <p className="mt-4 font-mono text-sm leading-5 text-muted">{stack.join(', ')}</p>
@@ -79,7 +82,7 @@ export default function Projects() {
         {projects.map((p) => (
           <li
             key={p.name}
-            className="grid gap-x-8 gap-y-3 border-b border-line py-5 md:grid-cols-[1fr_1.6fr_152px]"
+            className="rise grid gap-x-8 gap-y-3 border-b border-line py-5 md:grid-cols-[1fr_1.6fr_152px]"
           >
             <div>
               <h4 className="text-lg font-medium leading-6">{p.name}</h4>

@@ -6,8 +6,8 @@ const RING = { soft: '#e8002d', medium: '#e3b505', hard: '#ececea' };
 
 function Tyre({ compound }) {
   return (
-    <svg viewBox="0 0 16 16" className="h-4 w-4 shrink-0" aria-hidden="true">
-      <circle cx="8" cy="8" r="6.5" fill="none" stroke={RING[compound]} strokeWidth="2.5" />
+    <svg viewBox="0 0 16 16" className="roll h-4 w-4 shrink-0" aria-hidden="true">
+      <circle cx="8" cy="8" r="6.5" fill="none" stroke={RING[compound]} strokeWidth="2.5" strokeDasharray="15.4 5" />
     </svg>
   );
 }
@@ -19,7 +19,7 @@ export default function Skills() {
         {standings.map((row, i) => (
           <li
             key={row.area}
-            className="grid grid-cols-[32px_1fr] items-baseline gap-x-4 border-b border-line py-4 md:grid-cols-[32px_300px_1fr]"
+            className="rise grid grid-cols-[32px_1fr] items-baseline gap-x-4 border-b border-line py-4 md:grid-cols-[32px_300px_1fr]"
           >
             <span className="font-mono text-sm text-muted">{i + 1}</span>
             <h3 className="text-2xl leading-8">{row.area}</h3>

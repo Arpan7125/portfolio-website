@@ -46,6 +46,8 @@ export default function Header() {
         </button>
       </div>
 
+      <div aria-hidden="true" className="lap absolute inset-x-0 -bottom-px h-0.5 bg-racing" />
+
       {open && (
         <nav
           id="mobile-menu"

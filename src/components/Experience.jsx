@@ -8,7 +8,7 @@ export default function Experience() {
         {[...calendar].reverse().map((stop) => (
           <li
             key={stop.venue}
-            className="grid gap-x-8 gap-y-3 border-b border-line py-8 md:grid-cols-[200px_1fr_1.4fr]"
+            className="rise grid gap-x-8 gap-y-3 border-b border-line py-8 md:grid-cols-[200px_1fr_1.4fr]"
           >
             <p className="font-mono text-sm leading-7 text-secondary">
               {stop.period}
