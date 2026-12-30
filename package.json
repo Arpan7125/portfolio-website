@@ -5,23 +5,30 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
-    "preview": "vite preview"
+    "build": "vite build && vite build --ssr src/entry-server.jsx --outDir dist-ssr && node scripts/prerender.mjs",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "test": "vitest run"
   },
   "dependencies": {
+    "@fontsource/barlow": "^6.0.1",
+    "@fontsource/barlow-semi-condensed": "^6.0.1",
     "@fontsource/ibm-plex-mono": "^5.2.5",
-    "@fontsource/orbitron": "^5.2.5",
-    "@fontsource/rajdhani": "^5.2.5",
-    "@tsparticles/react": "^4.3.2",
-    "@tsparticles/slim": "^4.3.2",
-    "gsap": "^3.13.0",
     "react": "^19.1.1",
     "react-dom": "^19.1.1"
   },
   "devDependencies": {
+    "@eslint/js": "^10.0.1",
     "@tailwindcss/vite": "^4.1.13",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.15",
     "@vitejs/plugin-react": "^5.0.2",
+    "eslint": "^10.17.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.15.1",
+    "jsdom": "^31.3.0",
     "tailwindcss": "^4.1.13",
-    "vite": "^7.1.5"
+    "vite": "^7.1.5",
+    "vitest": "^5.1.2"
   }
 }
