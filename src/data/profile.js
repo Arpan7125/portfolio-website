@@ -277,6 +277,16 @@ export const projects = [
     live: 'https://rayeva-ai-demo.onrender.com',
   },
   {
+    name: 'Pahiya',
+    updated: '2026-12-31',
+    subtitle: 'Ride hailing with live tracking',
+    blurb:
+      'Ask for a bike, auto or car, get matched with a nearby driver, and watch them come to you on a free map. Two drivers can never take the same ride. It began in March 2025 as an unfinished Uber clone that could not create a ride, and I rebuilt it in December 2026. In the demo the other person is simulated and trips run fast. The first load can take a minute.',
+    stack: ['React', 'Node.js', 'Socket.io', 'MongoDB', 'OpenStreetMap'],
+    github: 'https://github.com/Arpan7125/pahiya',
+    live: 'https://pahiya-demo.onrender.com',
+  },
+  {
     name: 'Mission Crisis',
     updated: '2026-12-31',
     subtitle: 'Disaster message triage',
@@ -313,13 +323,6 @@ export const projects = [
       'Browses cars and their details from built-in sample data, with an MVVM structure and Retrofit in place for a real API.',
     stack: ['Kotlin', 'Jetpack Compose', 'Coroutines', 'Retrofit'],
     github: 'https://github.com/Arpan7125/Car-App',
-  },
-  {
-    name: 'UberClone',
-    subtitle: 'Realtime ride hailing',
-    blurb:
-      'Unfinished. The rider and driver screens are built in React. Creating a ride, matching drivers and live tracking are still to be repaired.',
-    stack: ['Node.js', 'React', 'Socket.io'],
   },
   {
     name: 'P2P Academic Library',
