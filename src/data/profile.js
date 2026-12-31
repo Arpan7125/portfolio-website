@@ -295,12 +295,13 @@ export const projects = [
   },
   {
     name: 'VCSource.ai',
-    updated: '2026-02-21',
-    subtitle: 'Startup sourcing for venture analysts',
+    updated: '2026-12-31',
+    subtitle: 'Startup search for venture analysts',
     blurb:
-      'A prototype for browsing ten sample startups, saving them to lists with notes and exporting them as CSV. The AI search and company lookup are being repaired, so the demo is not linked for now.',
+      'Search 1,426 real Y Combinator startups in plain English, read what a company says on its own website, then keep notes and lists or export them as CSV. The first version showed invented companies, so I rebuilt it on real data. Gemini is optional: it never supplies companies, and the demo runs without it.',
     stack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Gemini API'],
     github: 'https://github.com/Arpan7125/vc-sourcing-app',
+    live: 'https://vc-sourcing-app.vercel.app',
   },
   {
     name: 'Car App',

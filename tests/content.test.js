@@ -19,7 +19,6 @@ describe('portfolio content', () => {
   it('does not link to demos that are known to be wrong', () => {
     const live = all.map((p) => p.live);
     expect(live).not.toContain('https://cloud-sentinel-z3.vercel.app');
-    expect(live).not.toContain('https://vc-sourcing-app.vercel.app');
   });
 
   it('has a file and alt text for every image', () => {
