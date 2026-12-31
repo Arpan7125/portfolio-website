@@ -261,19 +261,20 @@ export const projects = [
     updated: '2026-12-31',
     subtitle: 'Cloud security dashboard',
     blurb:
-      'Collects AWS and Google Cloud security findings, scores how far each signed-in session can be trusted, and runs real post-quantum encryption and signatures. It records policies but does not block traffic, and hardware attestation is not built. 131 tests run on GitHub. In the demo you get your own sample data; the first load can take a minute.',
+      'Collects AWS and Google Cloud security findings, scores how far each signed-in session can be trusted, and runs real post-quantum encryption and signatures. It records policies but does not block traffic, and hardware attestation is not built. 155 tests run on GitHub. In the demo you get your own sample data; the first load can take a minute.',
     stack: ['React', 'TypeScript', 'Express', 'SQLite', 'WebSocket'],
     github: 'https://github.com/Arpan7125/cloudsentinel',
     live: 'https://cloudsentinel-demo-gdf1.onrender.com',
   },
   {
     name: 'Rayeva AI',
-    updated: '2026-02-27',
-    subtitle: 'AI modules for sustainable commerce',
+    updated: '2026-12-31',
+    subtitle: 'AI drafts, checked by code',
     blurb:
-      'Tags products and drafts B2B proposals with an LLM, and validates the answers before storing them. The budget check still lets some over-budget proposals through, and I am fixing it.',
-    stack: ['Node.js', 'Express', 'Prisma', 'OpenAI API'],
+      'Drafts client proposals, tags products and answers customers for a store that sells sustainable goods. Code checks each draft: totals stay within the budget, and eco claims need the seller’s own words. An internship assignment from February 2026 that I rebuilt in December. The demo drafts with simple rules, not a live AI, and I have not yet run it with the real Claude API. The first load can take a minute.',
+    stack: ['Node.js', 'Express', 'Prisma', 'PostgreSQL', 'Claude API'],
     github: 'https://github.com/Arpan7125/Rayeva-AI',
+    live: 'https://rayeva-ai-demo.onrender.com',
   },
   {
     name: 'Mission Crisis',
