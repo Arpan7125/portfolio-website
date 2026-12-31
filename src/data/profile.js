@@ -276,12 +276,13 @@ export const projects = [
   },
   {
     name: 'Mission Crisis',
-    updated: '2026-08-13',
+    updated: '2026-12-31',
     subtitle: 'Disaster message triage',
     blurb:
-      'An ensemble model that sorts real disaster messages into critical, high and low priority with 72% accuracy. It still misses about 41% of critical messages, so it is a study, not a tool to rely on. Part of my machine learning coursework.',
+      'An ensemble model that sorts real disaster messages into critical, high and low priority with 72% accuracy. It still misses about 41% of critical messages, so it is a study, not a tool to rely on. The demo runs in your browser and shows messages it gets wrong. Part of my machine learning coursework.',
     stack: ['Python', 'Jupyter', 'Ensemble ML', 'SHAP'],
     github: 'https://github.com/Arpan7125/AIML',
+    live: 'https://arpan7125.github.io/AIML/',
   },
   {
     name: 'DevOps pipeline',
