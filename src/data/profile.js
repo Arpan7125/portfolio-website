@@ -285,10 +285,10 @@ export const projects = [
   },
   {
     name: 'DevOps pipeline',
-    updated: '2026-06-08',
+    updated: '2026-12-31',
     subtitle: 'CI/CD starter',
     blurb:
-      'A React, Express and PostgreSQL app behind Nginx. GitHub Actions builds and checks it, then publishes the images. The deploy step to a Linux VM is not working yet.',
+      'A React, Express and PostgreSQL app behind Nginx. GitHub Actions tests it against a real database, starts the whole stack, checks that it recovers when the database goes down, then publishes the images. There is no live server yet, so the deploy step is switched off.',
     stack: ['Docker', 'Nginx', 'GitHub Actions', 'PostgreSQL'],
     github: 'https://github.com/Arpan7125/devops',
   },
