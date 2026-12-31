@@ -232,12 +232,13 @@ export const featured = [
 export const projects = [
   {
     name: 'IncidentDesk',
-    updated: '2026-12-22',
+    updated: '2026-12-31',
     subtitle: 'Incident tracker for engineering teams',
     blurb:
-      'Tracks an incident from open to resolved, with a timeline, search and a dashboard. The API refuses to resolve an incident without a root cause, and stops two people overwriting each other. 38 API tests run on GitHub.',
+      'Tracks an incident from open to resolved, with a timeline, search and a dashboard. The API refuses to resolve an incident without a root cause, and stops two people overwriting each other. 47 API tests run on GitHub. In the demo you get your own sample data; the first load can take a minute.',
     stack: ['React', 'Express', 'MongoDB', 'Vitest', 'Docker'],
     github: 'https://github.com/Arpan7125/incident-desk',
+    live: 'https://incident-desk-5qf0.onrender.com',
   },
   {
     name: 'Cats vs Dogs',
