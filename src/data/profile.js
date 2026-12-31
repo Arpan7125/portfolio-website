@@ -257,13 +257,14 @@ export const projects = [
     stack: ['NLP'],
   },
   {
-    name: 'CloudSentinel-Z3',
-    updated: '2026-06-15',
-    subtitle: 'Cloud security dashboard prototype',
+    name: 'CloudSentinel',
+    updated: '2026-12-31',
+    subtitle: 'Cloud security dashboard',
     blurb:
-      'A Flask prototype with views for cloud assets, threats, compliance and reports across AWS, Azure and GCP, running on sample data. The scores are sample values too.',
-    stack: ['Python', 'Flask', 'SQLAlchemy', 'Prometheus'],
-    github: 'https://github.com/Arpan7125/CloudSentinel-Z3',
+      'Collects AWS and Google Cloud security findings, scores how far each signed-in session can be trusted, and runs real post-quantum encryption and signatures. It records policies but does not block traffic, and hardware attestation is not built. 131 tests run on GitHub. In the demo you get your own sample data; the first load can take a minute.',
+    stack: ['React', 'TypeScript', 'Express', 'SQLite', 'WebSocket'],
+    github: 'https://github.com/Arpan7125/cloudsentinel',
+    live: 'https://cloudsentinel-demo-gdf1.onrender.com',
   },
   {
     name: 'Rayeva AI',
