@@ -1,8 +1,6 @@
 import { StrictMode } from 'react';
 import { createRoot, hydrateRoot } from 'react-dom/client';
 import App from './App';
-import { featured, projects } from './data/profile';
-import { wakeDemos } from './lib/wakeDemos';
 import './index.css';
 
 const root = document.getElementById('root');
@@ -19,8 +17,8 @@ if (root.hasChildNodes()) {
   createRoot(root).render(app);
 }
 
-// Not for pages opened in the background, and only once this page itself has loaded.
-const wake = () => setTimeout(() => wakeDemos([...featured, ...projects]), 1000);
+// Start the sleeping demos once this page has loaded and somebody looks at it. See api/wake.js.
+const wake = () => setTimeout(() => fetch('/api/wake').catch(() => {}), 1000);
 const whenSeen = () => {
   if (document.hidden) document.addEventListener('visibilitychange', wake, { once: true });
   else wake();

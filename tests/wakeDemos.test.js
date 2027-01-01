@@ -1,29 +1,19 @@
-import { afterEach, beforeEach, expect, it, vi } from 'vitest';
+import { afterEach, expect, it, vi } from 'vitest';
+import { GET } from '../api/wake';
 import { featured, projects } from '../src/data/profile';
-import { sleepingDemos, wakeDemos } from '../src/lib/wakeDemos';
+import { sleepingDemos } from '../src/lib/wakeDemos';
 
-beforeEach(() => sessionStorage.clear());
 afterEach(() => vi.unstubAllGlobals());
 
-const all = [...featured, ...projects];
-
-it('wakes every demo on Render, and nothing else', () => {
+it('wakes every demo on Render, and nothing else, even when they fail', async () => {
   const fetch = vi.fn(() => Promise.reject(new Error('asleep')));
   vi.stubGlobal('fetch', fetch);
-  wakeDemos(all);
-  const asked = fetch.mock.calls.map(([url]) => url);
-  expect(asked).toEqual(all.map((p) => p.live).filter((url) => url?.includes('.onrender.com')));
-  expect(asked.length).toBeGreaterThan(0);
-  expect(fetch.mock.calls.every(([, options]) => options.credentials === 'omit')).toBe(true);
-});
-
-it('wakes them once per tab', () => {
-  const fetch = vi.fn(() => Promise.resolve());
-  vi.stubGlobal('fetch', fetch);
-  wakeDemos(all);
-  const first = fetch.mock.calls.length;
-  wakeDemos(all);
-  expect(fetch).toHaveBeenCalledTimes(first);
+  const response = await GET();
+  const expected = [...featured, ...projects].map((p) => p.live).filter((url) => url?.includes('.onrender.com'));
+  expect(expected.length).toBeGreaterThan(0);
+  expect(fetch.mock.calls.map(([url]) => url)).toEqual(expected);
+  expect(response.status).toBe(204);
+  expect(response.headers.get('Cache-Control')).toContain('s-maxage=600');
 });
 
 it('skips projects without a demo or hosted elsewhere', () => {
