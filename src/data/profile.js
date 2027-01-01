@@ -60,7 +60,7 @@ export const calendar = [
     to: '2025-06',
     result: 'CGPA 8.56',
     notes: [
-      'Won the internal round of the Smart India Hackathon in 2024 with Mining Chatbot 2.0, an NLP assistant for mining law',
+      'Won the internal round of the Smart India Hackathon in 2024 with a team chatbot for mining law',
       'Studied data structures, algorithms, networks and databases',
       'Built my first Android and web projects',
     ],
@@ -250,11 +250,14 @@ export const projects = [
     github: 'https://github.com/Arpan7125/cats-vs-dogs-devops',
   },
   {
-    name: 'Mining Chatbot 2.0',
-    subtitle: 'Legal-compliance assistant',
+    name: 'Khanan',
+    updated: '2027-01-01',
+    subtitle: 'Mining law, quoted with its section',
     blurb:
-      'An assistant that answers questions about mining law. It won the internal round of the Smart India Hackathon in 2024. The original code is not published, and a rebuild is planned.',
-    stack: ['NLP'],
+      'Ask about mining in India and read the exact words of the law, with the section and the official page to cite. A 3D pit shows every section and lights up the answer. The idea began as a team chatbot that won the internal round of Smart India Hackathon in 2024. This is a new version from January 2027, built with AI help, and no AI model writes the answers.',
+    stack: ['JavaScript', 'Python', 'BM25 search', 'Canvas 3D'],
+    github: 'https://github.com/Arpan7125/khanan',
+    live: 'https://arpan7125.github.io/khanan/',
   },
   {
     name: 'CloudSentinel',
@@ -336,21 +339,23 @@ export const projects = [
     live: 'https://vc-sourcing-app.vercel.app',
   },
   {
-    name: 'Car App',
-    updated: '2026-02-27',
-    subtitle: 'Native Android car browser',
+    name: 'Gaadi',
+    updated: '2027-01-01',
+    subtitle: 'What a car uses and costs to drive',
     blurb:
-      'Browses cars and their details from built-in sample data, with an MVVM structure and Retrofit in place for a real API.',
-    stack: ['Kotlin', 'Jetpack Compose', 'Coroutines', 'Retrofit'],
-    github: 'https://github.com/Arpan7125/Car-App',
+      'An Android app with live figures from a US government service, shown in km per litre, and the cost of a month at your own fuel price. Saved cars open without internet. It began as a coursework app in February 2026, and I rebuilt it in January 2027 with AI help. The app file is on the release page.',
+    stack: ['Kotlin', 'Jetpack Compose', 'Coroutines'],
+    github: 'https://github.com/Arpan7125/gaadi',
   },
   {
-    name: 'Vehicle Management System',
-    subtitle: 'Parking and gate entry lab',
+    name: 'Phatak',
+    updated: '2027-01-01',
+    subtitle: 'Gate and parking register for a campus',
     blurb:
-      'A small coursework server that records parking and gate entries. Logins, maintenance scheduling and tracking are planned.',
-    stack: ['Node.js', 'Express'],
-    github: 'https://github.com/Arpan7125/lab08',
+      'A guard types a number plate and sees whose vehicle it is, whether it may come in, and where to park. Two gates can work at once without giving away the same place twice. It began as a coursework server in September 2025, and I rebuilt it in January 2027 with AI help. The campus in the demo is invented. The first load can take a minute.',
+    stack: ['Node.js', 'Express', 'JavaScript'],
+    github: 'https://github.com/Arpan7125/phatak',
+    live: 'https://phatak-demo.onrender.com',
   },
   {
     name: 'Upside Down Communicator',
@@ -363,13 +368,14 @@ export const projects = [
     live: 'https://arpan7125.github.io/-UPSIDE-DOWN-COMMUNICATOR-/',
   },
   {
-    name: 'Midas',
-    updated: '2026-01-30',
-    subtitle: 'JPMorgan Chase virtual experience',
+    name: 'Hisaab',
+    updated: '2027-01-01',
+    subtitle: 'Payments that count exactly once',
     blurb:
-      'The starter project from the Advanced Software Engineering programme on Forage. The repository holds only the starter code so far, and I have not added my solution yet.',
-    stack: ['Java', 'Spring Boot'],
-    github: 'https://github.com/Arpan7125/forage-midas',
+      'A payments service that keeps its books right when messages arrive twice, come in at the same moment or stop halfway. Buttons in the demo cause that trouble on purpose. Written new in January 2027 with AI help. The demo simulates the message queue, and the first load can take a minute.',
+    stack: ['Java', 'Spring Boot', 'Kafka', 'PostgreSQL'],
+    github: 'https://github.com/Arpan7125/hisaab',
+    live: 'https://hisaab-demo.onrender.com',
   },
 ];
 
@@ -378,7 +384,7 @@ export const trophies = [
   {
     year: '2024',
     title: 'Winner, Smart India Hackathon internal round',
-    detail: 'Mining Chatbot 2.0, an NLP assistant for mining law',
+    detail: 'A team chatbot for mining law, which became Khanan',
   },
   {
     year: '2025',
