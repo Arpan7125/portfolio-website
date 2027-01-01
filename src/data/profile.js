@@ -219,7 +219,7 @@ export const featured = [
     updated: '2026-03-04',
     subtitle: 'Online exams for faculty and students',
     blurb:
-      'A team project where faculty build courses, question banks and exams, with JWT login and role checks. I added question generation with Gemini, Google and GitHub sign-in, and the database changes behind them. Live proctoring is not in this version.',
+      'A team project with Bhagyasree Roy and Yanish Rai, where faculty build courses, question banks and exams, with JWT login and role checks. I added question generation with Gemini, Google and GitHub sign-in, and the database changes behind them. Live proctoring is not in this version.',
     stack: ['Node.js', 'Express', 'PostgreSQL', 'Prisma', 'Docker', 'JWT'],
     github: 'https://github.com/Arpan7125/procto-3.0',
   },
@@ -275,6 +275,16 @@ export const projects = [
     stack: ['Node.js', 'Express', 'Prisma', 'PostgreSQL', 'Claude API'],
     github: 'https://github.com/Arpan7125/Rayeva-AI',
     live: 'https://rayeva-ai-demo.onrender.com',
+  },
+  {
+    name: 'Parcha',
+    updated: '2026-12-31',
+    subtitle: 'Timed exams that mark themselves',
+    blurb:
+      'A teacher sets a paper and shares a code, students write it in the browser, and only written answers wait for a person. The server keeps the time, answers survive a dropped connection, and the answer key never reaches a student early. New in December 2026, with no code from Procto. In the demo the classmates are invented. The first load can take a minute.',
+    stack: ['React', 'Node.js', 'Express', 'PostgreSQL'],
+    github: 'https://github.com/Arpan7125/parcha',
+    live: 'https://parcha-demo.onrender.com',
   },
   {
     name: 'Pahiya',
