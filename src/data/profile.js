@@ -277,6 +277,16 @@ export const projects = [
     live: 'https://rayeva-ai-demo.onrender.com',
   },
   {
+    name: 'Baant',
+    updated: '2027-01-01',
+    subtitle: 'Files straight from computer to computer',
+    blurb:
+      'Students on one network pass a file to each other in pieces, with no file server in between. Every piece is checked against its hash, damaged ones are refused, and a download goes on when somebody leaves. It began in March 2026 as a P2P library that sent everything through one server, and I rebuilt it in January 2027. In the demo the students are simulated. The first load can take a minute.',
+    stack: ['Go', 'SHA-256', 'Ed25519'],
+    github: 'https://github.com/Arpan7125/baant',
+    live: 'https://baant-demo.onrender.com',
+  },
+  {
     name: 'Parcha',
     updated: '2026-12-31',
     subtitle: 'Timed exams that mark themselves',
@@ -333,14 +343,6 @@ export const projects = [
       'Browses cars and their details from built-in sample data, with an MVVM structure and Retrofit in place for a real API.',
     stack: ['Kotlin', 'Jetpack Compose', 'Coroutines', 'Retrofit'],
     github: 'https://github.com/Arpan7125/Car-App',
-  },
-  {
-    name: 'P2P Academic Library',
-    updated: '2026-03-27',
-    subtitle: 'File sharing for students',
-    blurb:
-      'A learning project in Go, layered into handlers, services and storage interfaces behind REST endpoints for uploads, search and ratings, with a Next.js frontend.',
-    stack: ['Go', 'Next.js'],
   },
   {
     name: 'Vehicle Management System',
