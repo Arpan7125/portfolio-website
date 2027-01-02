@@ -83,7 +83,7 @@ export default function Projects() {
         {projects.map((p) => (
           <li
             key={p.name}
-            className="rise grid gap-x-8 gap-y-3 border-b border-line py-5 md:grid-cols-[1fr_1.6fr_184px]"
+            className="rise grid gap-x-8 gap-y-3 border-b border-line py-5 md:grid-cols-[1fr_1.6fr_248px]"
           >
             <div>
               <h4 className="text-lg font-medium leading-6">{p.name}</h4>
