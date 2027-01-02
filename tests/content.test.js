@@ -11,7 +11,7 @@ describe('portfolio content', () => {
   });
 
   it('only links to https pages', () => {
-    const links = all.flatMap((p) => [p.github, p.live]).filter(Boolean);
+    const links = all.flatMap((p) => [p.github, p.live, p.download]).filter(Boolean);
     for (const link of links) expect(link).toMatch(/^https:\/\//);
   });
 

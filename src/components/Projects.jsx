@@ -7,6 +7,7 @@ function Links({ project }) {
 
   return [
     ['Live', project.live],
+    ['Download', project.download],
     ['Code', project.github],
   ]
     .filter(([, href]) => href)
@@ -82,7 +83,7 @@ export default function Projects() {
         {projects.map((p) => (
           <li
             key={p.name}
-            className="rise grid gap-x-8 gap-y-3 border-b border-line py-5 md:grid-cols-[1fr_1.6fr_152px]"
+            className="rise grid gap-x-8 gap-y-3 border-b border-line py-5 md:grid-cols-[1fr_1.6fr_184px]"
           >
             <div>
               <h4 className="text-lg font-medium leading-6">{p.name}</h4>

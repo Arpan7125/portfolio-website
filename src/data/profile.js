@@ -343,9 +343,10 @@ export const projects = [
     updated: '2027-01-01',
     subtitle: 'What a car uses and costs to drive',
     blurb:
-      'An Android app with live figures from a US government service, shown in km per litre, and the cost of a month at your own fuel price. Saved cars open without internet. It began as a coursework app in February 2026, and I rebuilt it in January 2027 with AI help. The app file is on the release page.',
+      'An Android app with live figures from a US government service, shown in km per litre, and the cost of a month at your own fuel price. Saved cars open without internet. It began as a coursework app in February 2026, and I rebuilt it in January 2027 with AI help. It needs Android 8 or newer.',
     stack: ['Kotlin', 'Jetpack Compose', 'Coroutines'],
     github: 'https://github.com/Arpan7125/gaadi',
+    download: 'https://github.com/Arpan7125/gaadi/releases/latest',
   },
   {
     name: 'Phatak',
